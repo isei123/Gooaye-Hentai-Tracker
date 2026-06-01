@@ -1,7 +1,7 @@
 # Gooaye-Hentai-Tracker
 
-> 股癌 Gooaye Podcast — Local Transcription & Stock-Mention Extraction Pipeline
-> 股癌 Podcast 本地語音轉錄與選股資訊抽取流水線
+>孟恭老公❤️💖💗💘💝💞💕❣️❤️‍🩹❤️‍🔥💓
+> 股癌 Podcast 本地語音轉文字
 
 Two interchangeable entry points (CLI + Tkinter GUI) that resolve a podcast URL,
 download the latest episode, and transcribe it with `faster-whisper large-v3`
@@ -123,7 +123,7 @@ Personal / educational use. Not affiliated with the Gooaye podcast or its host.
 
 ---
 
-## 中文 (繁體)
+## 中文
 
 ### 功能特色
 - **多平台 RSS 解析** — 支援 Apple Podcasts（透過 iTunes Lookup API）、
