@@ -1,0 +1,12 @@
+faster-whisper>=1.0.3
+huggingface_hub>=0.20.0
+feedparser>=6.0.10
+requests>=2.31.0
+pyyaml>=6.0
+tqdm>=4.66.0
+opencc-python-reimplemented>=0.1.7
+
+# Optional — install if you want NVIDIA GPU acceleration without a system-wide
+# CUDA Toolkit. These ship the cuBLAS 12 / cuDNN 9 runtimes that CTranslate2
+# (faster-whisper's backend) requires:
+#   pip install nvidia-cublas-cu12 nvidia-cudnn-cu12

@@ -1,0 +1,187 @@
+﻿source,target
+tsmc,TSMC
+nvidia,NVIDIA
+amd,AMD
+intel,Intel
+apple,Apple
+google,Google
+microsoft,Microsoft
+meta,Meta
+amazon,Amazon
+tesla,Tesla
+netflix,Netflix
+alphabet,Alphabet
+broadcom,Broadcom
+qualcomm,Qualcomm
+micron,Micron
+oracle,Oracle
+salesforce,Salesforce
+adobe,Adobe
+palantir,Palantir
+snowflake,Snowflake
+shopify,Shopify
+uber,Uber
+airbnb,Airbnb
+coinbase,Coinbase
+robinhood,Robinhood
+spacex,SpaceX
+asml,ASML
+samsung,Samsung
+sk hynix,SK Hynix
+mediatek,MediaTek
+foxconn,Foxconn
+openai,OpenAI
+chatgpt,ChatGPT
+gemini,Gemini
+copilot,Copilot
+midjourney,Midjourney
+stability ai,Stability AI
+hugging face,Hugging Face
+huggingface,Hugging Face
+llm,LLM
+agi,AGI
+transformer,Transformer
+gpt-4,GPT-4
+gpt4,GPT-4
+gpt-5,GPT-5
+h100,H100
+a100,A100
+b200,B200
+hopper,Hopper
+blackwell,Blackwell
+bitcoin,Bitcoin
+btc,BTC
+ethereum,Ethereum
+eth,ETH
+solana,Solana
+defi,DeFi
+nft,NFT
+dao,DAO
+web3,Web3
+stablecoin,Stablecoin
+usdc,USDC
+usdt,USDT
+比特币,比特幣
+以太币,以太幣
+区块链,區塊鏈
+稳定币,穩定幣
+fed,Fed
+fomc,FOMC
+cpi,CPI
+ppi,PPI
+pce,PCE
+gdp,GDP
+pmi,PMI
+qe,QE
+qt,QT
+powell,Powell
+jerome powell,Jerome Powell
+鲍威尔,鮑威爾
+鲍尔,鮑爾
+联准会,聯準會
+聯准會,聯準會
+美联储,美聯儲
+联储,聯儲
+通胀,通膨
+加息,升息
+减息,降息
+量化宽松,量化寬鬆
+软着陆,軟著陸
+硬着陆,硬著陸
+利率倒挂,利率倒掛
+联邦基金利率,聯邦基金利率
+eps,EPS
+ebitda,EBITDA
+roe,ROE
+roa,ROA
+roic,ROIC
+wacc,WACC
+fcf,FCF
+capex,CapEx
+opex,OpEx
+dcf,DCF
+npv,NPV
+irr,IRR
+pe ratio,P/E Ratio
+pb ratio,P/B Ratio
+ps ratio,P/S Ratio
+ev/ebitda,EV/EBITDA
+ai,AI
+gpu,GPU
+cpu,CPU
+ev,EV
+etf,ETF
+ipo,IPO
+ceo,CEO
+cfo,CFO
+saas,SaaS
+iaas,IaaS
+paas,PaaS
+esg,ESG
+iot,IoT
+5g,5G
+6g,6G
+vr,VR
+vc,VC
+chips act,CHIPS Act
+inflation reduction act,Inflation Reduction Act
+chip war,Chip War
+vision pro,Vision Pro
+apple vision pro,Apple Vision Pro
+sp500,S&P 500
+s&p500,S&P 500
+s&p 500,S&P 500
+nasdaq,NASDAQ
+dow jones,Dow Jones
+russell 2000,Russell 2000
+vix,VIX
+spy,SPY
+qqq,QQQ
+voo,VOO
+iwm,IWM
+vti,VTI
+soxx,SOXX
+smh,SMH
+那斯达克,那斯達克
+道琼斯,道瓊斯
+罗素,羅素
+恒生指数,恆生指數
+沪深300,滬深300
+加权指数,加權指數
+鸿海,鴻海
+联发科,聯發科
+台积电,台積電
+中华电信,中華電信
+alibaba,Alibaba
+tencent,Tencent
+腾讯,騰訊
+baidu,Baidu
+byd,BYD
+比亚迪,比亞迪
+xiaomi,Xiaomi
+pinduoduo,Pinduoduo
+meituan,Meituan
+美团,美團
+nio,NIO
+hedge fund,Hedge Fund
+private equity,Private Equity
+venture capital,Venture Capital
+ark invest,ARK Invest
+berkshire,Berkshire
+berkshire hathaway,Berkshire Hathaway
+buffett,Buffett
+buffet,Buffett
+charlie munger,Charlie Munger
+cathie wood,Cathie Wood
+ray dalio,Ray Dalio
+elon musk,Elon Musk
+价值投资,價值投資
+成长股,成長股
+价值股,價值股
+moderna,Moderna
+biontech,BioNTech
+pfizer,Pfizer
+辉瑞,輝瑞
+zoom,Zoom
+peloton,Peloton
+doordash,DoorDash

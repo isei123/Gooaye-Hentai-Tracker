@@ -1,0 +1,77 @@
+# ---------------------------------------------------------------------------
+# Large model weights & runtime caches (NEVER commit)
+# ---------------------------------------------------------------------------
+# faster-whisper / HuggingFace weights live here (~3 GB for large-v3).
+models/
+
+# Downloaded podcast audio (.mp3 / .m4a / etc.)
+downloads/
+!downloads/.gitkeep
+
+# Generated transcripts (.txt) and any local serialized analysis (.json)
+output/
+!output/.gitkeep
+
+# UI state and any locally-mutated data (keep the curated terms.csv)
+data/ui_state.json
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.openharness-venv/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Test / coverage
+.coverage
+.coverage.*
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+nosetests.xml
+coverage.xml
+
+# ---------------------------------------------------------------------------
+# IDE / editor
+# ---------------------------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code local config (machine-specific permissions / hooks)
+.claude/
+
+# ---------------------------------------------------------------------------
+# OS junk
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---------------------------------------------------------------------------
+# Secrets — never let credentials leak
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
